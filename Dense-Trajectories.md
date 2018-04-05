@@ -1,4 +1,5 @@
 The dense trajectories code reads in a video file and draws trajectories that follow moving objects.  The original code is from Heng Wang.  More information can be found at http://lear.inrialpes.fr/people/wang/dense_trajectories  The original paper for this work is:
+
 @inproceedings{wang:2011:inria-00583818:1,
   AUTHOR = {Heng Wang and Alexander Kl{\"a}ser and Cordelia Schmid and Cheng-Lin Liu},
   TITLE = {{Action Recognition by Dense Trajectories}},
